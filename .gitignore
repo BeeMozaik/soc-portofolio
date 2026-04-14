@@ -1,0 +1,38 @@
+# API Keys & Secrets — JANGAN pernah commit ini!
+.env
+*.env
+config.ini
+secrets.txt
+api_keys.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Output files (jangan commit hasil output)
+*.log
+report_*.json
+ioc_output_*.csv
+
+# Screenshots (opsional — kamu bisa hapus baris ini jika mau commit screenshots)
+# screenshots/
